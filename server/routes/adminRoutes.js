@@ -17,7 +17,7 @@ const {
   importFromOpenStreetMap,
 } = require('../controllers/adminController');
 const { authenticate, authorizeRoles } = require('../middleware/authMiddleware');
-const { uploadTempleImages } = require('../middleware/uploadMiddleware');
+const { uploadAndPersistTempleImages } = require('../middleware/uploadMiddleware');
 const { validateRequest } = require('../middleware/validateMiddleware');
 const {
   verifyTempleValidator,
@@ -40,8 +40,8 @@ router.delete('/taxonomy/:id', deleteTaxonomy);
 
 router.get('/temples', getTemples);
 router.get('/temples/duplicates', getDuplicates);
-router.post('/temples', uploadTempleImages.array('images', 6), createTemple);
-router.put('/temples/:id', uploadTempleImages.array('images', 6), updateTemple);
+router.post('/temples', ...uploadAndPersistTempleImages('images', 6), createTemple);
+router.put('/temples/:id', ...uploadAndPersistTempleImages('images', 6), updateTemple);
 router.delete('/temples/:id', deleteTemple);
 router.patch(
   '/temples/:id/verify',

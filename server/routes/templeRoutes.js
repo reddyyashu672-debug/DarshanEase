@@ -9,7 +9,7 @@ const {
   getTempleDetails,
 } = require('../controllers/templeController');
 const { authenticate } = require('../middleware/authMiddleware');
-const { uploadTempleImages } = require('../middleware/uploadMiddleware');
+const { uploadAndPersistTempleImages } = require('../middleware/uploadMiddleware');
 
 const router = express.Router();
 
@@ -21,7 +21,7 @@ router.get('/taxonomy', getTaxonomy);
 router.post(
   '/submit',
   authenticate,
-  uploadTempleImages.array('images', 6),
+  ...uploadAndPersistTempleImages('images', 6),
   submitSacredPlace
 );
 router.get('/:id', getTempleDetails);

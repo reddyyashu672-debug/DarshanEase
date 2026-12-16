@@ -31,6 +31,12 @@ const env = {
     process.env.OPENROUTER_FALLBACK_MODEL || 'google/gemma-4-26b-a4b-it:free'
   ).trim(),
   openrouterMaxTokens: Math.min(Number(process.env.OPENROUTER_MAX_TOKENS) || 900, 1500),
+  publicBaseUrl: (process.env.RENDER_EXTERNAL_URL || process.env.PUBLIC_API_URL || '')
+    .trim()
+    .replace(/\/+$/, ''),
+  cloudinaryCloudName: (process.env.CLOUDINARY_CLOUD_NAME || '').trim(),
+  cloudinaryApiKey: (process.env.CLOUDINARY_API_KEY || '').trim(),
+  cloudinaryApiSecret: (process.env.CLOUDINARY_API_SECRET || '').trim(),
 };
 
 module.exports = { env, validateEnv };

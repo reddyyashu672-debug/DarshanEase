@@ -3,6 +3,7 @@ const Temple = require('./Temple');
 const DarshanService = require('./DarshanService');
 const Booking = require('./Booking');
 const SacredTaxonomy = require('./SacredTaxonomy');
+const UploadedMedia = require('./UploadedMedia');
 
 module.exports = {
   User,
@@ -10,4 +11,5 @@ module.exports = {
   DarshanService,
   Booking,
   SacredTaxonomy,
+  UploadedMedia,
 };

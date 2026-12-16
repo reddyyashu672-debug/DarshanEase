@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import AlertBanner from '../components/AlertBanner';
+import TempleImageUploadField from '../components/TempleImageUploadField';
 import { useLanguage } from '../hooks/useLanguage';
 import { getErrorMessage } from '../services/api';
 import { fetchSacredTaxonomy, submitSacredPlace } from '../services/templeService';
@@ -468,16 +469,11 @@ export default function SubmitPlacePage() {
               </div>
 
               <div className="col-md-6">
-                <label htmlFor="sub-images" className="form-label fw-semibold">
-                  {t('submitPlace.uploadLabel')}
-                </label>
-                <input
+                <TempleImageUploadField
                   id="sub-images"
-                  type="file"
-                  multiple
-                  accept="image/jpeg,image/png,image/webp"
-                  className="form-control"
-                  onChange={(e) => setFiles(e.target.files)}
+                  label={t('submitPlace.uploadLabel')}
+                  files={files}
+                  onChange={setFiles}
                 />
               </div>
 

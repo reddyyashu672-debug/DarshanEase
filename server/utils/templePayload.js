@@ -50,7 +50,11 @@ const buildTempleFieldsFromRequest = (body = {}, files = []) => {
     rawLon !== undefined && rawLon !== null && rawLon !== '' ? Number(rawLon) : null;
 
   const uploadedPaths = Array.isArray(files)
-    ? files.map((file) => `/uploads/temples/${file.filename}`)
+    ? files
+        .map((file) =>
+          file.cloudUrl || (file.filename ? `/uploads/temples/${file.filename}` : '')
+        )
+        .filter(Boolean)
     : [];
 
   const bodyImages = toStringArray(body.images);

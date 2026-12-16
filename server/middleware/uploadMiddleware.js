@@ -1,12 +1,8 @@
-const fs = require('fs');
 const path = require('path');
-const crypto = require('crypto');
 const multer = require('multer');
 const ApiError = require('../utils/ApiError');
 const { env } = require('../config/env');
-
-const TEMPLE_UPLOAD_DIR = path.join(__dirname, '..', 'uploads', 'temples');
-fs.mkdirSync(TEMPLE_UPLOAD_DIR, { recursive: true });
+const { persistTempleImage } = require('../utils/mediaStorage');
 
 const ALLOWED_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const ALLOWED_MIME_TYPES = new Set([
@@ -16,16 +12,7 @@ const ALLOWED_MIME_TYPES = new Set([
   'image/webp',
 ]);
 
-const storage = multer.diskStorage({
-  destination: (_req, _file, cb) => {
-    cb(null, TEMPLE_UPLOAD_DIR);
-  },
-  filename: (_req, file, cb) => {
-    const ext = path.extname(file.originalname).toLowerCase();
-    const safeSuffix = `${Date.now()}-${crypto.randomBytes(6).toString('hex')}`;
-    cb(null, `temple-${safeSuffix}${ext}`);
-  },
-});
+const storage = multer.memoryStorage();
 
 const imageFileFilter = (_req, file, cb) => {
   const ext = path.extname(file.originalname).toLowerCase();
@@ -54,6 +41,30 @@ const uploadTempleImages = multer({
   },
 });
 
+const persistUploadedTempleImages = async (req, _res, next) => {
+  try {
+    if (!Array.isArray(req.files) || req.files.length === 0) {
+      return next();
+    }
+
+    await Promise.all(
+      req.files.map(async (file) => {
+        file.cloudUrl = await persistTempleImage(file, req);
+      })
+    );
+
+    return next();
+  } catch (error) {
+    return next(error);
+  }
+};
+
+const uploadAndPersistTempleImages = (fieldName = 'images', maxCount = 6) => [
+  uploadTempleImages.array(fieldName, maxCount),
+  persistUploadedTempleImages,
+];
+
 module.exports = {
   uploadTempleImages,
+  uploadAndPersistTempleImages,
 };

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import AlertBanner from '../components/AlertBanner';
 import LoadingSpinner from '../components/LoadingSpinner';
+import TempleImageUploadField from '../components/TempleImageUploadField';
 import { useAuth } from '../hooks/useAuth';
 import { getErrorMessage } from '../services/api';
 import { verifyBookingPass } from '../services/bookingService';
@@ -571,16 +572,11 @@ export default function OrganizerDashboardPage() {
                   />
                 </div>
                 <div className="col-md-6">
-                  <label htmlFor="org-t-photos" className="form-label fw-semibold">
-                    Upload Temple Images
-                  </label>
-                  <input
+                  <TempleImageUploadField
                     id="org-t-photos"
-                    type="file"
-                    multiple
-                    accept="image/jpeg,image/png,image/webp"
-                    className="form-control"
-                    onChange={(e) => setImageFiles(e.target.files)}
+                    label="Upload Temple Images"
+                    files={imageFiles}
+                    onChange={setImageFiles}
                   />
                 </div>
                 <div className="col-12">

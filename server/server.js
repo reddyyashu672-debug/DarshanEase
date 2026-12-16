@@ -2,8 +2,10 @@ const path = require('path');
 const express = require('express');
 const cors = require('cors');
 const morgan = require('morgan');
+const mongoose = require('mongoose');
 const { env, validateEnv } = require('./config/env');
 const connectDB = require('./config/db');
+const { UploadedMedia } = require('./models');
 const apiRoutes = require('./routes');
 const {
   notFoundHandler,
@@ -15,6 +17,7 @@ validateEnv();
 const app = express();
 
 app.disable('x-powered-by');
+app.set('trust proxy', 1);
 
 const normalizeOrigin = (origin) => origin.trim().replace(/\/+$/, '');
 
@@ -72,7 +75,34 @@ if (env.nodeEnv !== 'test') {
   app.use(morgan(env.nodeEnv === 'production' ? 'combined' : 'dev'));
 }
 
-// Serve uploaded temple images statically
+// Serve uploaded temple images stored persistently in MongoDB Atlas
+const servePersistedMedia = async (req, res, next) => {
+  try {
+    const { id } = req.params;
+    if (!mongoose.isValidObjectId(id)) {
+      return res.status(404).json({ success: false, message: 'Media not found' });
+    }
+    const media = await UploadedMedia.findById(id).lean();
+    if (!media || !media.data) {
+      return res.status(404).json({ success: false, message: 'Media not found' });
+    }
+    const buffer = Buffer.isBuffer(media.data)
+      ? media.data
+      : Buffer.from(media.data.buffer || media.data);
+    res.setHeader('Content-Type', media.mimeType || 'image/jpeg');
+    res.setHeader('Content-Length', buffer.length);
+    res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+    res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
+    return res.status(200).send(buffer);
+  } catch (error) {
+    return next(error);
+  }
+};
+
+app.get('/uploads/media/:id/:filename', servePersistedMedia);
+app.get('/uploads/media/:id', servePersistedMedia);
+
+// Serve uploaded temple images statically (existing curated assets & local disk fallback)
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Mount MVC API routes

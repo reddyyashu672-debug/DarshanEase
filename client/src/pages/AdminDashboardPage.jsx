@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import AlertBanner from '../components/AlertBanner';
 import LoadingSpinner from '../components/LoadingSpinner';
+import TempleImageUploadField from '../components/TempleImageUploadField';
 import {
   createAdminTaxonomy,
   createAdminTemple,
@@ -51,6 +52,7 @@ export default function AdminDashboardPage() {
     description: '',
     officialWebsite: '',
   });
+  const [adminImageFiles, setAdminImageFiles] = useState([]);
 
   // OSM & JSON import states
   const [osmForm, setOsmForm] = useState({
@@ -175,6 +177,7 @@ export default function AdminDashboardPage() {
           longitude: newPlace.longitude !== '' ? Number(newPlace.longitude) : null,
         })
       );
+      Array.from(adminImageFiles).forEach((file) => fd.append('images', file));
       await createAdminTemple(fd);
       setSuccess('New verified sacred place added.');
       setNewPlace({
@@ -190,6 +193,7 @@ export default function AdminDashboardPage() {
         description: '',
         officialWebsite: '',
       });
+      setAdminImageFiles([]);
       await loadAll();
       setActiveTab('places');
     } catch (err) {
@@ -642,6 +646,15 @@ export default function AdminDashboardPage() {
                     className="form-control"
                     value={newPlace.longitude}
                     onChange={(e) => setNewPlace((p) => ({ ...p, longitude: e.target.value }))}
+                  />
+                </div>
+                <div className="col-12">
+                  <TempleImageUploadField
+                    id="admin-t-photos"
+                    label="Temple Images"
+                    labelClassName="form-label small fw-semibold"
+                    files={adminImageFiles}
+                    onChange={setAdminImageFiles}
                   />
                 </div>
                 <div className="col-12">
