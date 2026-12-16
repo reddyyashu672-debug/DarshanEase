@@ -1,4 +1,7 @@
-const rawUploadsBase = (import.meta.env.VITE_UPLOADS_BASE_URL ?? '')
+const rawUploadsBase = (
+  import.meta.env.VITE_UPLOADS_BASE_URL ??
+  (import.meta.env.PROD ? 'https://darshanease-g9x5.onrender.com' : '')
+)
   .trim()
   .replace(/\/+$/, '');
 const UPLOADS_BASE_URL = rawUploadsBase.endsWith('/uploads')

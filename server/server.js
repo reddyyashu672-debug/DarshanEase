@@ -43,9 +43,14 @@ app.use(
       ) {
         return callback(null, true);
       }
-      return callback(new Error('Origin not allowed by CORS'));
+      const corsError = new Error('Origin not allowed by CORS');
+      corsError.statusCode = 403;
+      return callback(corsError);
     },
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true,
+    optionsSuccessStatus: 204,
   })
 );
 app.use((req, res, next) => {
