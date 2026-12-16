@@ -1,6 +1,9 @@
-const UPLOADS_BASE_URL =
-  import.meta.env.VITE_UPLOADS_BASE_URL ??
-  (import.meta.env.PROD ? '' : 'http://localhost:5000');
+const rawUploadsBase = (import.meta.env.VITE_UPLOADS_BASE_URL ?? '')
+  .trim()
+  .replace(/\/+$/, '');
+const UPLOADS_BASE_URL = rawUploadsBase.endsWith('/uploads')
+  ? rawUploadsBase.slice(0, -'/uploads'.length)
+  : rawUploadsBase;
 
 /**
  * Formats numbers in Indian Rupees (INR).

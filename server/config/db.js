@@ -8,6 +8,7 @@ const connectDB = async () => {
   try {
     const conn = await mongoose.connect(env.mongoUri, {
       serverSelectionTimeoutMS: 5000,
+      family: 4,
     });
 
     console.log(

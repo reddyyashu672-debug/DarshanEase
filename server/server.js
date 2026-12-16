@@ -16,16 +16,31 @@ const app = express();
 
 app.disable('x-powered-by');
 
+const normalizeOrigin = (origin) => origin.trim().replace(/\/+$/, '');
+
 const allowedOrigins = env.clientUrl
   .split(',')
-  .map((origin) => origin.trim())
+  .map(normalizeOrigin)
   .filter(Boolean);
+
+const vercelOriginPattern = /^https:\/\/[a-z0-9-]+\.vercel\.app$/i;
+
+const devLoopbackOrigins =
+  env.nodeEnv !== 'production'
+    ? ['http://localhost:5173', 'http://127.0.0.1:5173']
+    : [];
 
 // Core middleware
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin)) {
+      const cleanOrigin = origin ? normalizeOrigin(origin) : '';
+      if (
+        !origin ||
+        allowedOrigins.includes(cleanOrigin) ||
+        devLoopbackOrigins.includes(cleanOrigin) ||
+        vercelOriginPattern.test(cleanOrigin)
+      ) {
         return callback(null, true);
       }
       return callback(new Error('Origin not allowed by CORS'));
