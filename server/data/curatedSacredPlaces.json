@@ -1,0 +1,335 @@
+[
+  {
+    "name": "Sri Harmandir Sahib (Golden Temple)",
+    "religion": "Sikhism",
+    "tradition": "Sikhism",
+    "category": "Gurdwara",
+    "description": "The holiest shrine in Sikhism, surrounded by the sacred Amrit Sarovar pool in Amritsar and welcoming visitors of all faiths with the community Langar.",
+    "history": "Foundation laid in the late 16th century under Guru Arjan Dev Ji; the Adi Granth was installed here in 1604 CE.",
+    "location": {
+      "country": "India",
+      "state": "Punjab",
+      "city": "Amritsar",
+      "address": "Golden Temple Road, Atta Mandi, Katra Ahluwalia",
+      "pincode": "143006",
+      "latitude": 31.62,
+      "longitude": 74.8765
+    },
+    "officialWebsite": "https://www.sgpc.net",
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "rampsOrElevators": true,
+      "notes": "Wheelchairs and assistance are available at main entrance gates."
+    },
+    "visitorGuidelines": "Cover your head before entering the complex, remove shoes and wash feet at the designated counters, and maintain respectful silence inside the sanctum.",
+    "images": [
+      "/uploads/temples/harmandir-sahib.jpg"
+    ],
+    "otherServices": [
+      "Guru Ka Langar (Community Kitchen)",
+      "Jora Ghar (Footwear Deposit)"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:in-harmandir-sahib",
+      "url": "https://www.sgpc.net"
+    },
+    "featured": true
+  },
+  {
+    "name": "Basilica of Bom Jesus",
+    "religion": "Christianity",
+    "tradition": "Roman Catholic",
+    "category": "Church",
+    "description": "A UNESCO World Heritage Baroque church in Old Goa, internationally renowned for its ornate gilded altar and laterite stone facade.",
+    "history": "Construction began in 1594 and the church was consecrated in May 1605; elevated to a minor basilica in 1946.",
+    "location": {
+      "country": "India",
+      "state": "Goa",
+      "city": "Old Goa",
+      "address": "Old Goa Road, Bainguinim",
+      "pincode": "403402",
+      "latitude": 15.5009,
+      "longitude": 73.9116
+    },
+    "officialWebsite": "https://whc.unesco.org/en/list/234/",
+    "visitorGuidelines": "Modest attire is requested; refrain from flash photography during liturgical services.",
+    "images": [
+      "/uploads/temples/bom-jesus-goa.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:in-bom-jesus-goa",
+      "url": "https://whc.unesco.org/en/list/234/"
+    },
+    "featured": false
+  },
+  {
+    "name": "Notre-Dame Cathedral of Paris",
+    "religion": "Christianity",
+    "tradition": "Roman Catholic",
+    "category": "Cathedral",
+    "description": "Historic French Gothic cathedral located on the Ile de la Cite in Paris, celebrated for its flying buttresses, rose windows, and spiritual heritage.",
+    "history": "Construction commenced in 1163 under Bishop Maurice de Sully and continued into the 14th century; reopened following restoration in December 2024.",
+    "location": {
+      "country": "France",
+      "state": "Ile-de-France",
+      "city": "Paris",
+      "address": "6 Parvis Notre-Dame - Pl. Jean-Paul II",
+      "pincode": "75004",
+      "latitude": 48.853,
+      "longitude": 2.3499
+    },
+    "officialWebsite": "https://www.notredamedeparis.fr",
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "rampsOrElevators": true
+    },
+    "visitorGuidelines": "Observe silence during Mass and prayer; follow official cathedral entry advisories.",
+    "images": [
+      "/uploads/temples/notre-dame-paris.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:fr-notre-dame",
+      "url": "https://www.notredamedeparis.fr"
+    },
+    "featured": true
+  },
+  {
+    "name": "Sheikh Zayed Grand Mosque",
+    "religion": "Islam",
+    "tradition": "Islamic Heritage",
+    "category": "Mosque",
+    "description": "One of the largest mosques in the world, located in Abu Dhabi, featuring 82 white marble domes, reflective pools, and intricate floral inlays.",
+    "history": "Initiated by Sheikh Zayed bin Sultan Al Nahyan and officially opened in December 2007 as a center for cultural dialogue and worship.",
+    "location": {
+      "country": "United Arab Emirates",
+      "state": "Abu Dhabi",
+      "city": "Abu Dhabi",
+      "address": "Al Rawdah, Sheikh Rashid Bin Saeed Street",
+      "latitude": 24.4128,
+      "longitude": 54.475
+    },
+    "officialWebsite": "https://www.szgmc.gov.ae",
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "rampsOrElevators": true,
+      "parkingAvailable": true
+    },
+    "visitorGuidelines": "Modest clothing covering arms and legs is required; women are requested to cover their hair inside the mosque.",
+    "images": [
+      "/uploads/temples/sheikh-zayed-mosque.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:ae-sheikh-zayed-mosque",
+      "url": "https://www.szgmc.gov.ae"
+    },
+    "featured": true
+  },
+  {
+    "name": "Jama Masjid, Delhi",
+    "religion": "Islam",
+    "tradition": "Sunni",
+    "category": "Mosque",
+    "description": "One of India's largest historic mosques, built in red sandstone and white marble overlooking Old Delhi.",
+    "history": "Commissioned by Mughal Emperor Shah Jahan and completed in 1656 CE.",
+    "location": {
+      "country": "India",
+      "state": "Delhi",
+      "city": "New Delhi",
+      "address": "Jama Masjid Road, Chandni Chowk",
+      "pincode": "110006",
+      "latitude": 28.6507,
+      "longitude": 77.2334
+    },
+    "visitorGuidelines": "Remove footwear at the entrance; dress modestly and avoid visiting during congregational Friday prayer hours if touring.",
+    "images": [
+      "/uploads/temples/jama-masjid-delhi.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:in-jama-masjid-delhi"
+    },
+    "featured": false
+  },
+  {
+    "name": "Ranakpur Jain Temple (Chaturmukha Dharana Vihara)",
+    "religion": "Jainism",
+    "tradition": "Svetambara Jainism",
+    "category": "Jain Temple",
+    "description": "Celebrated white marble Jain temple in the Aravalli valley dedicated to Tirthankara Rishabhanatha, famed for its 1,444 uniquely carved pillars.",
+    "history": "Constructed in the 15th century CE under the patronage of Rana Kumbha and Seth Dharna Shah.",
+    "location": {
+      "country": "India",
+      "state": "Rajasthan",
+      "city": "Ranakpur",
+      "address": "Desuri Tehsil, Pali District",
+      "pincode": "306702",
+      "latitude": 25.1157,
+      "longitude": 73.4728
+    },
+    "visitorGuidelines": "Leather items, tobacco, and non-vegetarian items are strictly prohibited. Modest attire is required.",
+    "images": [
+      "/uploads/temples/ranakpur-jain.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:in-ranakpur-jain"
+    },
+    "featured": false
+  },
+  {
+    "name": "Paradesi Synagogue",
+    "religion": "Judaism",
+    "tradition": "Sephardic Judaism",
+    "category": "Synagogue",
+    "description": "The oldest active synagogue in the Commonwealth of Nations, situated in Mattancherry (Jew Town), Kochi, noted for hand-painted Chinese tiles and Belgian chandeliers.",
+    "history": "Built in 1568 CE by the Malabari and Sephardic Jewish community of Cochin with royal land grant support from the Raja of Kochi.",
+    "location": {
+      "country": "India",
+      "state": "Kerala",
+      "city": "Kochi",
+      "address": "Synagogue Lane, Jew Town, Mattancherry",
+      "pincode": "682002",
+      "latitude": 9.9574,
+      "longitude": 76.2594
+    },
+    "visitorGuidelines": "Closed on Shabbat (Saturdays) and Jewish holidays. Remove footwear before entering the main prayer hall.",
+    "images": [
+      "/uploads/temples/paradesi-synagogue.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:in-paradesi-synagogue"
+    },
+    "featured": false
+  },
+  {
+    "name": "Great Synagogue of Rome (Tempio Maggiore)",
+    "religion": "Judaism",
+    "tradition": "Italian Jewish Tradition",
+    "category": "Synagogue",
+    "description": "Monumental synagogue along the Tiber River in Rome housing the Jewish Museum of Rome and an ornate Art Nouveau-Assyrian Revival sanctuary.",
+    "history": "Designed by Vincenzo Costa and Osvaldo Armanni and inaugurated in 1904.",
+    "location": {
+      "country": "Italy",
+      "state": "Lazio",
+      "city": "Rome",
+      "address": "Lungotevere de' Cenci",
+      "pincode": "00186",
+      "latitude": 41.8921,
+      "longitude": 12.478
+    },
+    "officialWebsite": "https://www.museoebraico.roma.it",
+    "accessibility": {
+      "wheelchairAccessible": true
+    },
+    "visitorGuidelines": "Security screening and valid photo ID are required for entry; closed on Saturdays and Jewish holidays.",
+    "images": [
+      "/uploads/temples/great-synagogue-rome.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:it-great-synagogue-rome",
+      "url": "https://www.museoebraico.roma.it"
+    },
+    "featured": false
+  },
+  {
+    "name": "Boudhanath Stupa",
+    "religion": "Buddhism",
+    "tradition": "Tibetan Buddhism",
+    "category": "Stupa",
+    "description": "One of the largest spherical stupas in the world in Kathmandu, ringed by prayer wheels, monasteries, and saffron-painted dome eyes.",
+    "history": "Traditionally attributed to the Licchavi period (circa 5th–6th century CE) along the historic trans-Himalayan trade route; inscribed as a UNESCO World Heritage Site.",
+    "location": {
+      "country": "Nepal",
+      "state": "Bagmati Province",
+      "city": "Kathmandu",
+      "address": "Boudha Road",
+      "pincode": "44600",
+      "latitude": 27.7215,
+      "longitude": 85.362
+    },
+    "visitorGuidelines": "Walk clockwise (kora) around the stupa and avoid stepping over prayer offerings.",
+    "images": [
+      "/uploads/temples/boudhanath-stupa.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:np-boudhanath-stupa",
+      "url": "https://whc.unesco.org/en/list/121/"
+    },
+    "featured": false
+  },
+  {
+    "name": "Sik Sik Yuen Wong Tai Sin Temple",
+    "religion": "Taoism",
+    "tradition": "Taoism / Multi-tradition",
+    "category": "Temple",
+    "description": "A renowned traditional temple in Kowloon, Hong Kong, dedicated to Great Immortal Wong, incorporating Taoist, Buddhist, and Confucian principles.",
+    "history": "Established at its present Chuk Yuen site in 1921 and opened publicly to worshippers and visitors across Hong Kong.",
+    "location": {
+      "country": "China",
+      "state": "Hong Kong SAR",
+      "city": "Hong Kong",
+      "address": "2 Chuk Yuen Village, Wong Tai Sin, Kowloon",
+      "latitude": 22.3426,
+      "longitude": 114.1936
+    },
+    "officialWebsite": "https://www.siksikyuen.org.hk",
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "rampsOrElevators": true
+    },
+    "visitorGuidelines": "Follow designated incense zones and respect worshippers inside the Good Wish Garden and main hall.",
+    "images": [
+      "/uploads/temples/wong-tai-sin.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:hk-wong-tai-sin",
+      "url": "https://www.siksikyuen.org.hk"
+    },
+    "featured": false
+  },
+  {
+    "name": "Uluru-Kata Tjuta Cultural Centre & Sacred Heritage Site",
+    "religion": "Indigenous & Traditional",
+    "tradition": "Anangu Traditional Law (Tjukurpa)",
+    "category": "Sacred Site",
+    "description": "Jointly managed by Anangu Traditional Owners and Parks Australia, the Cultural Centre introduces visitors to Tjukurpa spiritual law and respectful engagement with sacred sites.",
+    "history": "Handed back to the Anangu Traditional Owners in 1985 and recognized as a dual UNESCO World Heritage cultural and natural landscape.",
+    "location": {
+      "country": "Australia",
+      "state": "Northern Territory",
+      "city": "Yulara",
+      "address": "Lasseter Highway, Uluru-Kata Tjuta National Park",
+      "pincode": "0872",
+      "latitude": -25.3444,
+      "longitude": 131.0369
+    },
+    "officialWebsite": "https://parksaustralia.gov.au/uluru/",
+    "accessibility": {
+      "wheelchairAccessible": true,
+      "parkingAvailable": true
+    },
+    "visitorGuidelines": "Climbing Uluru is permanently closed out of respect for Anangu sacred law. Observe all no-photography signs around sensitive sacred sites.",
+    "communityPrivacy": {
+      "isSensitiveLocation": true,
+      "restrictedAccess": true,
+      "privacyNotice": "Certain sacred areas around Uluru and Kata Tjuta carry strict cultural and photography restrictions under Anangu Traditional Law. Remain on marked public paths."
+    },
+    "images": [
+      "/uploads/temples/uluru-sacred-site.jpg"
+    ],
+    "source": {
+      "name": "Curated Multi-Faith Directory",
+      "externalId": "curated:au-uluru-cultural-centre",
+      "url": "https://parksaustralia.gov.au/uluru/"
+    },
+    "featured": false
+  }
+]

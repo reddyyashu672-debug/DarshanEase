@@ -1,0 +1,203 @@
+/* Scoped exclusively to the dedicated DarshanEase AI Assistant page */
+.de-ai-sanctuary-page {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  min-block-size: calc(100dvh - 150px);
+  background: linear-gradient(180deg, #faf1de 0%, #f2e2c2 56%, #e7d1a8 100%);
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+  .de-ai-sanctuary-page {
+    background: linear-gradient(180deg in oklab, #faf1de 0%, #f2e2c2 56%, #e7d1a8 100%);
+  }
+}
+
+.de-ai-sanctuary-page .de-ai-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.de-ai-sanctuary-page .de-ai-sanctuary-photo {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 44%;
+  opacity: 0.9;
+  display: block;
+}
+
+.de-ai-sanctuary-page .de-ai-sanctuary-veil {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(255, 249, 232, 0.22) 0%, transparent 60%),
+    radial-gradient(circle at 18% 12%, rgba(254, 243, 199, 0.34) 0%, transparent 50%),
+    linear-gradient(
+      180deg,
+      rgba(252, 247, 236, 0.36) 0%,
+      rgba(246, 235, 212, 0.24) 50%,
+      rgba(235, 218, 185, 0.42) 100%
+    );
+}
+
+.de-ai-sanctuary-page .de-ai-ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.8;
+}
+
+.de-ai-sanctuary-page .de-ai-ambient-orb-top {
+  inline-size: min(480px, 74vw);
+  block-size: min(480px, 74vw);
+  inset-block-start: -110px;
+  inset-inline-end: -50px;
+  background: radial-gradient(
+    circle,
+    rgba(217, 154, 46, 0.28) 0%,
+    rgba(254, 243, 199, 0.12) 65%,
+    transparent 100%
+  );
+}
+
+.de-ai-sanctuary-page .de-ai-ambient-orb-bottom {
+  inline-size: min(420px, 68vw);
+  block-size: min(420px, 68vw);
+  inset-block-end: -120px;
+  inset-inline-start: -70px;
+  background: radial-gradient(
+    circle,
+    rgba(180, 83, 9, 0.16) 0%,
+    rgba(246, 237, 224, 0.1) 60%,
+    transparent 100%
+  );
+}
+
+.de-ai-sanctuary-page .de-ai-sacred-geometry {
+  position: absolute;
+  inline-size: min(560px, 88vw);
+  block-size: auto;
+  inset-block-start: -85px;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  opacity: 0.34;
+}
+
+.de-ai-sanctuary-page .de-ai-foreground {
+  position: relative;
+  z-index: 1;
+}
+
+/* Translucent frosted-glass chat shell allowing sanctuary art to show softly behind messages */
+.de-ai-sanctuary-page .de-ai-shell {
+  background-color: rgba(255, 252, 245, 0.36) !important;
+  backdrop-filter: blur(9px) saturate(1.12);
+  -webkit-backdrop-filter: blur(9px) saturate(1.12);
+  border: 1px solid rgba(201, 154, 46, 0.5) !important;
+  box-shadow:
+    0 24px 56px rgba(76, 17, 17, 0.16),
+    0 8px 24px rgba(201, 154, 46, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72) !important;
+}
+
+.de-ai-sanctuary-page .de-ai-sidebar {
+  background: linear-gradient(
+    180deg,
+    rgba(250, 242, 226, 0.76) 0%,
+    rgba(252, 248, 240, 0.68) 100%
+  );
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.de-ai-sanctuary-page .de-ai-sidebar-item {
+  background-color: rgba(255, 253, 249, 0.9);
+}
+
+.de-ai-sanctuary-page .de-ai-workspace {
+  background-color: rgba(255, 252, 246, 0.22);
+}
+
+.de-ai-sanctuary-page .de-ai-header {
+  background: linear-gradient(90deg, rgba(76, 17, 17, 0.94) 0%, rgba(107, 29, 29, 0.9) 100%);
+  backdrop-filter: blur(8px);
+}
+
+.de-ai-sanctuary-page .de-ai-messages {
+  background:
+    radial-gradient(circle at top right, rgba(254, 243, 199, 0.22), transparent 50%),
+    rgba(255, 252, 245, 0.22);
+}
+
+.de-ai-sanctuary-page .de-ai-bubble-assistant {
+  background-color: rgba(255, 253, 249, 0.94);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 20px rgba(44, 30, 22, 0.08);
+}
+
+.de-ai-sanctuary-page .de-ai-bubble-user {
+  box-shadow: 0 6px 20px rgba(76, 17, 17, 0.18);
+}
+
+.de-ai-sanctuary-page .de-ai-prompt-card {
+  background-color: rgba(255, 253, 249, 0.92);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(44, 30, 22, 0.06);
+}
+
+.de-ai-sanctuary-page .de-ai-composer {
+  background-color: rgba(252, 247, 238, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.de-ai-sanctuary-page .de-ai-input-shell {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .de-ai-sanctuary-page .de-ai-ambient-orb {
+    animation: deSanctuaryGlow 14s ease-in-out infinite alternate;
+  }
+
+  .de-ai-sanctuary-page .de-ai-sacred-geometry {
+    animation: deSanctuaryHaloSpin 120s linear infinite;
+  }
+}
+
+@keyframes deSanctuaryGlow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(-12px, 10px, 0) scale(1.06);
+    opacity: 0.92;
+  }
+}
+
+@keyframes deSanctuaryHaloSpin {
+  from {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  to {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .de-ai-sanctuary-page .de-ai-shell {
+    block-size: auto;
+    min-block-size: calc(100dvh - 180px);
+  }
+
+  .de-ai-sanctuary-page .de-ai-sanctuary-photo {
+    object-position: center center;
+  }
+}

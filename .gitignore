@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads (track curated seed images only; ignore user uploads)
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/temples/
+server/uploads/temples/*
+!server/uploads/temples/*.jpg
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

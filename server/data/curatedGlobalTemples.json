@@ -1,0 +1,388 @@
+[
+  {
+    "name": "Pashupatinath Temple",
+    "religion": "Hinduism",
+    "category": "Hindu Temple",
+    "deity": "Lord Shiva (Pashupati)",
+    "description": "One of the holiest Hindu temples dedicated to Lord Shiva along the banks of the Bagmati River in Kathmandu, recognized as a UNESCO World Heritage Site.",
+    "history": "Historically documented since the Licchavi period in the 5th century CE, with the current golden-roofed pagoda structure reconstructed in the late 17th century.",
+    "location": {
+      "country": "Nepal",
+      "state": "Bagmati Province",
+      "city": "Kathmandu",
+      "address": "Pashupati Nath Road, Gaushala",
+      "pincode": "44600",
+      "latitude": 27.7104,
+      "longitude": 85.3487
+    },
+    "images": [
+      "/uploads/temples/pashupatinath.jpg"
+    ],
+    "officialWebsite": "https://pashupatitourism.org.np",
+    "otherServices": [
+      "Bagmati Evening Aarti",
+      "Heritage Courtyard"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:np-pashupatinath",
+      "url": "https://whc.unesco.org/en/list/121/"
+    },
+    "featured": true
+  },
+  {
+    "name": "Sri Dalada Maligawa (Temple of the Sacred Tooth Relic)",
+    "religion": "Buddhism",
+    "category": "Buddhist Temple",
+    "deity": "",
+    "description": "Located inside the royal palace complex of Kandy, Sri Dalada Maligawa houses the sacred tooth relic of Gautama Buddha and is a major pilgrimage destination.",
+    "history": "Established in the late 16th century under King Vimaladharmasuriya I of Kandy and inscribed as a UNESCO World Heritage Site.",
+    "location": {
+      "country": "Sri Lanka",
+      "state": "Central Province",
+      "city": "Kandy",
+      "address": "Sri Dalada Veediya",
+      "pincode": "20000",
+      "latitude": 7.2936,
+      "longitude": 80.6413
+    },
+    "images": [
+      "/uploads/temples/dalada-maligawa.jpg"
+    ],
+    "officialWebsite": "https://sridaladamaligawa.lk",
+    "otherServices": [
+      "Daily Thevava Rituals",
+      "Sacred Relic Museum"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:lk-dalada-maligawa",
+      "url": "https://sridaladamaligawa.lk"
+    },
+    "featured": true
+  },
+  {
+    "name": "Paro Taktsang (Tiger's Nest Monastery)",
+    "religion": "Buddhism",
+    "category": "Buddhist Monastery",
+    "deity": "",
+    "description": "Dramatically perched on a cliffside 3,120 meters above sea level in the Paro Valley, Paro Taktsang is Bhutan's most iconic Himalayan sacred monastery.",
+    "history": "Built in 1692 around the Taktsang Senge Samdup cave associated with Guru Padmasambhava's meditation in the 8th century.",
+    "location": {
+      "country": "Bhutan",
+      "state": "Paro District",
+      "city": "Paro",
+      "address": "Taktsang Trail, Upper Paro Valley",
+      "latitude": 27.4919,
+      "longitude": 89.3635
+    },
+    "images": [
+      "/uploads/temples/paro-taktsang.jpg"
+    ],
+    "otherServices": [
+      "Mountain Pilgrimage Trail",
+      "Butter Lamp Offering"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:bt-paro-taktsang"
+    },
+    "featured": true
+  },
+  {
+    "name": "Angkor Wat Temple Complex",
+    "religion": "Hinduism",
+    "category": "Historic Heritage Temple",
+    "deity": "Lord Vishnu (Historical)",
+    "description": "The largest religious monument in the world, located in Siem Reap, featuring iconic lotus-bud towers and extensive sandstone bas-relief galleries.",
+    "history": "Constructed in the early 12th century under Khmer King Suryavarman II initially as a Hindu temple dedicated to Vishnu before gradually transforming into a Buddhist temple.",
+    "location": {
+      "country": "Cambodia",
+      "state": "Siem Reap Province",
+      "city": "Siem Reap",
+      "address": "Angkor Archaeological Park",
+      "latitude": 13.4125,
+      "longitude": 103.867
+    },
+    "images": [
+      "/uploads/temples/angkor-wat.jpg"
+    ],
+    "otherServices": [
+      "Sunrise Causeway Viewing",
+      "Archaeological Park Entry"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:kh-angkor-wat",
+      "url": "https://whc.unesco.org/en/list/668/"
+    },
+    "featured": true
+  },
+  {
+    "name": "Wat Arun Ratchawararam",
+    "religion": "Buddhism",
+    "category": "Buddhist Temple",
+    "deity": "",
+    "description": "Famous riverside temple on the west bank of the Chao Phraya River in Bangkok, celebrated for its porcelain-encrusted central prang spire.",
+    "history": "Dating back to the Ayutthaya Kingdom, the temple was restored by King Taksin in 1768 and expanded under King Rama II and Rama III.",
+    "location": {
+      "country": "Thailand",
+      "state": "Bangkok",
+      "city": "Bangkok",
+      "address": "158 Thanon Wang Doem, Wat Arun, Bangkok Yai",
+      "pincode": "10600",
+      "latitude": 13.7437,
+      "longitude": 100.4889
+    },
+    "images": [
+      "/uploads/temples/wat-arun.jpg"
+    ],
+    "otherServices": [
+      "Riverside Ferry Pier",
+      "Ordination Hall"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:th-wat-arun"
+    },
+    "featured": false
+  },
+  {
+    "name": "Prambanan Temple Compounds",
+    "religion": "Hinduism",
+    "category": "Historic Heritage Temple",
+    "deity": "Trimurti (Shiva, Vishnu, Brahma)",
+    "description": "The largest Hindu temple site in Indonesia, rising with towering 47-meter central spires across the fertile plains near Yogyakarta.",
+    "history": "Built in the 9th century during the Mataram Kingdom and recognized by UNESCO for its classical Central Javanese architecture.",
+    "location": {
+      "country": "Indonesia",
+      "state": "Special Region of Yogyakarta",
+      "city": "Sleman",
+      "address": "Jl. Raya Solo - Yogyakarta No.16, Kranggan",
+      "pincode": "55571",
+      "latitude": -7.752,
+      "longitude": 110.4915
+    },
+    "images": [
+      "/uploads/temples/prambanan.jpg"
+    ],
+    "otherServices": [
+      "Heritage Park Museum",
+      "Ramayana Open-Air Grounds"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:id-prambanan",
+      "url": "https://whc.unesco.org/en/list/642/"
+    },
+    "featured": false
+  },
+  {
+    "name": "Sri Subramaniar Swamy Temple (Batu Caves)",
+    "religion": "Hinduism",
+    "category": "Hindu Temple",
+    "deity": "Lord Murugan",
+    "description": "A renowned limestone hill shrine just north of Kuala Lumpur, approached via 272 colorful steps beside a towering golden statue of Lord Murugan.",
+    "history": "Consecrated in 1891 by K. Thamboosamy Pillai, Batu Caves serves as the focal point of Malaysia's annual Thaipusam pilgrimage.",
+    "location": {
+      "country": "Malaysia",
+      "state": "Selangor",
+      "city": "Gombak",
+      "address": "Gombak, 68100 Batu Caves",
+      "pincode": "68100",
+      "latitude": 3.2379,
+      "longitude": 101.684
+    },
+    "images": [
+      "/uploads/temples/batu-caves.jpg"
+    ],
+    "otherServices": [
+      "Cave Sanctuary",
+      "Thaipusam Heritage Plaza"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:my-batu-caves"
+    },
+    "featured": false
+  },
+  {
+    "name": "Sri Mariamman Temple",
+    "religion": "Hinduism",
+    "category": "Hindu Temple",
+    "deity": "Goddess Mariamman",
+    "description": "Singapore's oldest Hindu temple in the heart of Chinatown, admired for its richly sculpted Dravidian gopuram and vibrant community festivals.",
+    "history": "Founded in 1827 by Naraina Pillai and gazetted as a National Monument of Singapore in 1973.",
+    "location": {
+      "country": "Singapore",
+      "state": "Central Region",
+      "city": "Singapore",
+      "address": "244 South Bridge Road",
+      "pincode": "058793",
+      "latitude": 1.2827,
+      "longitude": 103.8452
+    },
+    "images": [
+      "/uploads/temples/sri-mariamman-sg.jpg"
+    ],
+    "officialWebsite": "https://heb.org.sg",
+    "otherServices": [
+      "Evening Prayers",
+      "Cultural Heritage Tours"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:sg-sri-mariamman"
+    },
+    "featured": false
+  },
+  {
+    "name": "Fushimi Inari Taisha",
+    "religion": "Shinto",
+    "category": "Shinto Shrine",
+    "deity": "Inari Okami",
+    "description": "Head shrine of the kami Inari in southern Kyoto, world-famous for thousands of vermilion Senbon Torii gates winding up forested Mount Inari.",
+    "history": "Established in 711 CE by the Hata clan on Inariyama hill prior to Kyoto becoming Japan's imperial capital.",
+    "location": {
+      "country": "Japan",
+      "state": "Kyoto Prefecture",
+      "city": "Kyoto",
+      "address": "68 Fukakusa Yabunouchicho, Fushimi Ward",
+      "pincode": "612-0882",
+      "latitude": 34.9671,
+      "longitude": 135.7727
+    },
+    "images": [
+      "/uploads/temples/global-shinto-shrine.jpg"
+    ],
+    "officialWebsite": "https://inari.jp",
+    "otherServices": [
+      "Mountain Torii Trail",
+      "Ema Prayer Plaques"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:jp-fushimi-inari"
+    },
+    "featured": true
+  },
+  {
+    "name": "Yonghe Temple (Lama Temple)",
+    "religion": "Buddhism",
+    "category": "Buddhist Temple",
+    "deity": "",
+    "description": "A celebrated Tibetan Buddhist monastery and imperial architectural complex in Dongcheng District, Beijing, featuring a monumental 18-meter Maitreya statue.",
+    "history": "Built in 1694 during the Qing Dynasty as an imperial residence before being converted into a lamasery in 1744.",
+    "location": {
+      "country": "China",
+      "state": "Beijing",
+      "city": "Beijing",
+      "address": "12 Yonghegong Street, Dongcheng District",
+      "pincode": "100007",
+      "latitude": 39.9472,
+      "longitude": 116.4173
+    },
+    "images": [
+      "/uploads/temples/yonghe-temple.jpg"
+    ],
+    "otherServices": [
+      "Incense Courtyard",
+      "Cultural Exhibition Halls"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:cn-yonghe-temple"
+    },
+    "featured": false
+  },
+  {
+    "name": "BAPS Shri Swaminarayan Akshardham (Robbinsville)",
+    "religion": "Hinduism",
+    "category": "Hindu Temple",
+    "deity": "Bhagwan Swaminarayan",
+    "description": "An expansive traditional Hindu mandir complex in New Jersey featuring hand-carved Italian marble, Indian limestone, and peaceful cultural gardens.",
+    "history": "Dedicated in 2023 after years of traditional stone craftsmanship by artisans and volunteers across North America.",
+    "location": {
+      "country": "United States",
+      "state": "New Jersey",
+      "city": "Robbinsville",
+      "address": "112 North Main Street, Windsor",
+      "pincode": "08561",
+      "latitude": 40.2528,
+      "longitude": -74.5763
+    },
+    "images": [
+      "/uploads/temples/baps-robbinsville.jpg"
+    ],
+    "officialWebsite": "https://www.baps.org/Global-Network/North-America/Robbinsville.aspx",
+    "otherServices": [
+      "Visitor Welcome Center",
+      "Shayona Vegetarian Cafe"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:us-baps-robbinsville"
+    },
+    "featured": false
+  },
+  {
+    "name": "BAPS Shri Swaminarayan Mandir (Neasden Temple)",
+    "religion": "Hinduism",
+    "category": "Hindu Temple",
+    "deity": "Bhagwan Swaminarayan",
+    "description": "Europe's first traditional stone-carved Hindu temple in North West London, built using Bulgarian limestone and Italian Carrara marble.",
+    "history": "Inaugurated in August 1995 by Pramukh Swami Maharaj, serving as a prominent spiritual and cultural landmark in the United Kingdom.",
+    "location": {
+      "country": "United Kingdom",
+      "state": "Greater London",
+      "city": "London",
+      "address": "105-119 Brentfield Road, Neasden",
+      "pincode": "NW10 8LD",
+      "latitude": 51.5472,
+      "longitude": -0.2602
+    },
+    "images": [
+      "/uploads/temples/baps-neasden.jpg"
+    ],
+    "officialWebsite": "https://londonmandir.baps.org",
+    "otherServices": [
+      "Understanding Hinduism Exhibition",
+      "Evening Arti"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:uk-neasden-mandir"
+    },
+    "featured": false
+  },
+  {
+    "name": "Sri Venkateswara Temple (Helensburgh)",
+    "religion": "Hinduism",
+    "category": "Hindu Temple",
+    "deity": "Lord Venkateswara (Balaji)",
+    "description": "One of the earliest and largest traditional South Indian Hindu temples in Australia, nestled amidst serene bushland south of Sydney.",
+    "history": "Founded in 1978 and consecrated in 1985 following traditional Agama Shastra stone architecture.",
+    "location": {
+      "country": "Australia",
+      "state": "New South Wales",
+      "city": "Helensburgh",
+      "address": "Temple Road, Helensburgh",
+      "pincode": "2508",
+      "latitude": -34.1815,
+      "longitude": 150.9885
+    },
+    "images": [
+      "/uploads/temples/svt-helensburgh.jpg"
+    ],
+    "officialWebsite": "https://www.svtsydney.org",
+    "otherServices": [
+      "Canteen Prasadam",
+      "Weekend Cultural Programs"
+    ],
+    "source": {
+      "name": "Curated Heritage Directory",
+      "externalId": "curated:au-svt-helensburgh"
+    },
+    "featured": false
+  }
+]
