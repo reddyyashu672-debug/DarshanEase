@@ -37,16 +37,28 @@ export const formatDate = (dateValue, locale = 'en-IN') => {
 };
 
 /**
- * Resolves a stored image path (e.g. /uploads/temples/...) against the backend URL.
+ * Resolves a stored image path cleanly:
+ * - Full external/cloud HTTPS URLs are returned as-is.
+ * - Bundled curated temple images under /uploads/temples/ load from the deployed frontend domain.
+ * - Any other relative backend upload path (e.g. /uploads/media/...) resolves against UPLOADS_BASE_URL.
  */
 export const resolveImageUrl = (imagePath) => {
   if (!imagePath) {
     return '/favicon.svg';
   }
-  if (imagePath.startsWith('http://') || imagePath.startsWith('https://')) {
+  if (
+    imagePath.startsWith('http://') ||
+    imagePath.startsWith('https://') ||
+    imagePath.startsWith('blob:') ||
+    imagePath.startsWith('data:')
+  ) {
     return imagePath;
   }
-  return `${UPLOADS_BASE_URL}${imagePath.startsWith('/') ? '' : '/'}${imagePath}`;
+  const normalizedPath = imagePath.startsWith('/') ? imagePath : `/${imagePath}`;
+  if (normalizedPath.startsWith('/uploads/temples/')) {
+    return normalizedPath;
+  }
+  return `${UPLOADS_BASE_URL}${normalizedPath}`;
 };
 
 /**
